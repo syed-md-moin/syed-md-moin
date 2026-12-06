@@ -66,9 +66,9 @@ CONFIG = {
     # Projects (your 3 repos).
     "projects": [
         {
-            "title": "QueryPilot: NL-to-SQL Agent",
-            "desc": "An AI agent that turns plain-English questions into SQL queries and returns the results, so anyone can query a database without writing SQL.",
-            "tags": ["AI Agent", "NL-to-SQL", "Python"],
+            "title": "QueryPilot: AI Task Assistant",
+            "desc": "A conversational agent that manages tasks in plain English. It picks the right tool and runs create, read, update and delete operations on SQLite.",
+            "tags": ["LangChain", "LangGraph", "Streamlit"],
             "url": "https://github.com/syed-md-moin/QueryPilot-Natural-Language-to-SQL-Agent",
         },
         {
