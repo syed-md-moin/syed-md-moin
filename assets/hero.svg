@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Syed Mohammed Moinuddin - Aspiring Agentic AI Engineer"><title>Syed Mohammed Moinuddin - Aspiring Agentic AI Engineer</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#8b5cf6"/><stop offset="0.55" stop-color="#f472b6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120c2e"/><stop offset="1" stop-color="#07162e"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="38"/></filter>
+<clipPath id="type"><rect x="60" y="140" height="44" width="0">
+<animate attributeName="width" values="0;375;375;0" keyTimes="0;0.45;0.9;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="card"><rect width="900" height="280" rx="22"/></clipPath></defs>
+<g clip-path="url(#card)">
+<rect width="900" height="280" fill="url(#bg)"/>
+<g filter="url(#blur)">
+<circle cx="170" cy="60" r="90" fill="#8b5cf6" opacity=".55"><animate attributeName="cy" values="60;120;60" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="760" cy="210" r="100" fill="#22d3ee" opacity=".35"><animate attributeName="cx" values="760;690;760" dur="11s" repeatCount="indefinite"/></circle>
+<circle cx="520" cy="40" r="70" fill="#f472b6" opacity=".30"><animate attributeName="cy" values="40;90;40" dur="7s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="0.5" y="0.5" width="899" height="279" rx="22" fill="none" stroke="#2a2450"/>
+<text x="60" y="68" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" fill="#22d3ee">// hello, world</text>
+<text x="60" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="52" font-weight="800" fill="url(#g)">Syed Mohammed Moinuddin</text>
+<g clip-path="url(#type)"><text x="60" y="172" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="22" fill="#ece9ff" textLength="375" lengthAdjust="spacing">Aspiring Agentic AI Engineer</text></g>
+<rect y="150" width="3" height="28" fill="#22d3ee"><animate attributeName="x" values="60;435;435;60" keyTimes="0;0.45;0.9;1" dur="8s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="60" y="228" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#9b97b8">Final-year student  ·  LangChain  ·  FastAPI  ·  AWS Bedrock</text>
+</g></svg>

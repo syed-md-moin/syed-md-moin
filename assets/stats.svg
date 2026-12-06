@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="At a glance"><title>At a glance</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#8b5cf6"/><stop offset="0.55" stop-color="#f472b6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><g transform="translate(0,0)"><rect x=".5" y=".5" width="206" height="109" rx="16" fill="#13102b" stroke="#2a2450"/>
+<text x="103.5" y="56" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="url(#g)">Final-Year</text>
+<text x="103.5" y="84" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#9b97b8">STUDENT</text>
+<rect x="83.5" y="100" width="40" height="3" rx="1.5" fill="#8b5cf6"><animate attributeName="width" values="40;90;40" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+<animate attributeName="x" values="83.5;58.5;83.5" dur="4s" begin="0.0s" repeatCount="indefinite"/></rect></g><g transform="translate(231,0)"><rect x=".5" y=".5" width="206" height="109" rx="16" fill="#13102b" stroke="#2a2450"/>
+<text x="103.5" y="56" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="url(#g)">Agentic AI</text>
+<text x="103.5" y="84" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#9b97b8">MAIN FOCUS</text>
+<rect x="83.5" y="100" width="40" height="3" rx="1.5" fill="#8b5cf6"><animate attributeName="width" values="40;90;40" dur="4s" begin="0.5s" repeatCount="indefinite"/>
+<animate attributeName="x" values="83.5;58.5;83.5" dur="4s" begin="0.5s" repeatCount="indefinite"/></rect></g><g transform="translate(462,0)"><rect x=".5" y=".5" width="206" height="109" rx="16" fill="#13102b" stroke="#2a2450"/>
+<text x="103.5" y="56" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="url(#g)">Bedrock</text>
+<text x="103.5" y="84" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#9b97b8">CLOUD LLMS</text>
+<rect x="83.5" y="100" width="40" height="3" rx="1.5" fill="#8b5cf6"><animate attributeName="width" values="40;90;40" dur="4s" begin="1.0s" repeatCount="indefinite"/>
+<animate attributeName="x" values="83.5;58.5;83.5" dur="4s" begin="1.0s" repeatCount="indefinite"/></rect></g><g transform="translate(693,0)"><rect x=".5" y=".5" width="206" height="109" rx="16" fill="#13102b" stroke="#2a2450"/>
+<text x="103.5" y="56" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="url(#g)">FastAPI</text>
+<text x="103.5" y="84" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#9b97b8">BACKEND APIS</text>
+<rect x="83.5" y="100" width="40" height="3" rx="1.5" fill="#8b5cf6"><animate attributeName="width" values="40;90;40" dur="4s" begin="1.5s" repeatCount="indefinite"/>
+<animate attributeName="x" values="83.5;58.5;83.5" dur="4s" begin="1.5s" repeatCount="indefinite"/></rect></g></svg>
